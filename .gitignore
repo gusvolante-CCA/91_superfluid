@@ -48,8 +48,5 @@ sc/.gas-snapshot
 *.swo
 *~
 
-# Git
-.git/
-
 # Claude
 .claude/
